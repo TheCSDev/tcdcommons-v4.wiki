@@ -1,0 +1,1 @@
+For those looking for information on the `Player Badge` system, how it works, and how to disable it, I have documented it in the [Better Stats wiki](https://github.com/TheCSDev/mc-better-stats/wiki).
