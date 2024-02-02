@@ -1,8 +1,8 @@
 The config file for this mod may be created in the `config` folder that is located wherever your Minecraft installation is located.
 
-Config file name: `tcdcommons.json`
-Config file format: `JSON`
-Default config file:
+Config file name: `tcdcommons.json`  
+Config file format: `JSON`  
+Default config file:  
 ```json
 {
 	"server-enablePlayerBadges": false,
