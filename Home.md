@@ -4,8 +4,6 @@ Welcome to the mc-tcdcommons wiki!
 - [CurseForge](https://www.curseforge.com/projects/711539)
 - [Modrinth](https://modrinth.com/mod/Eldc1g37)
 
-### API documentation
-For mod developers looking to use this mod's APIs, the following links;
-- [TCDCommons API JavaDoc](https://javadoc.thecsdev.com/mc-tcdcommons/)
-
-I plan on eventually writing proper guides on working with the APIs. In the meantime, you may ask me anything if you have any questions or need any help.
+### Documentation
+> [!IMPORTANT]
+> Due to GitHub's markdown limitations, a much clearer and easier-to-navigate documentation has been written, and can be found on [TheCSDev.Com](https://thecsdev.com/docs/tcdcommons/).
